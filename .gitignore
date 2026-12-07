@@ -49,3 +49,9 @@ package.old.json
 npm-debug.log*
 yarn-debug.log*
 yarn-error.log*
+AGENTS.md
+GEMINI.md
+CLAUDE.md
+.antigravityignore
+.gemini/
+.agent/
