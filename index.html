@@ -393,14 +393,14 @@
             <div class="project-body">
               <h3 id="project-homelab-title">Homelab AI Cluster: Infraestrutura Distribuída On-Premise</h3>
               <p>
-                Arquitetura distribuída multi-nó para inferência de <strong>IA Privada (Ollama)</strong>, descarregando tarefas de RAG e embeddings vetoriais (<code>bge-m3</code>) em nó satélite. Conta com KVM sem fio no <strong>GNOME Wayland (Deskflow)</strong> com auto-aprovação de portal via <code>Atspi</code> e streaming de áudio sem perdas multi-sala (PipeWire + Snapcast).
+                Arquitetura distribuída multi-nó para inferência de <strong>IA Privada (<code>llama.cpp</code>)</strong>, descarregando tarefas de RAG 2 estágios e embeddings (<code>bge-m3</code>) em nó satélite. Conta com KVM sem fio no <strong>GNOME Wayland (Deskflow)</strong> com auto-aprovação de portal via <code>Atspi</code> e streaming de áudio sem perdas multi-sala (PipeWire + Snapcast).
               </p>
               <div class="project-tags" aria-label="Tecnologias utilizadas">
                 <span>Fedora Linux (Wayland)</span>
-                <span>Ollama Cluster (GPU)</span>
+                <span>llama.cpp Cluster (GPU)</span>
+                <span>Hybrid FastAPI Gateway</span>
                 <span>Deskflow (libei)</span>
                 <span>PipeWire &amp; Snapcast</span>
-                <span>Open WebUI Docker</span>
                 <span>Python &amp; systemd</span>
               </div>
             </div>
@@ -415,24 +415,24 @@
           <article class="project-card featured" aria-labelledby="project-n8n-title">
             <div class="project-thumb">
               <img src="images/project-n8n.svg"
-                   alt="Diagrama de arquitetura do projeto n8n Workflows com Docker e Ollama local"
+                   alt="Diagrama de arquitetura do projeto n8n Workflows com Docker e llama.cpp local"
                    width="800"
                    height="420"
                    loading="lazy">
             </div>
             <div class="project-card-header">
-              <span class="project-category"><i class="fa fa-cogs" aria-hidden="true"></i> Automação &amp; IA Privada</span>
+              <span class="project-category"><i class="fa fa-cogs" aria-hidden="true"></i> IA &amp; Automação</span>
               <span class="project-status">Destaque</span>
             </div>
             <div class="project-body">
               <h3 id="project-n8n-title">n8n Workflows: Enterprise Data &amp; AI Automation</h3>
               <p>
-                Hub de automações corporativas inteligentes com <strong>n8n Self-Hosted</strong> e Docker. Conecta serviços em nuvem, otimiza processos manuais e integra agentes de IA locais via <strong>Ollama</strong> para análise e geração de dados com custo operacional zero de API e privacidade total (LGPD).
+                Hub de automações corporativas inteligentes com <strong>n8n Self-Hosted</strong> e Docker. Conecta serviços e APIs, otimiza processos manuais e integra agentes de IA locais via <strong><code>llama.cpp</code></strong> para análise e geração de dados com custo operacional zero de API e privacidade total (LGPD).
               </p>
               <div class="project-tags" aria-label="Tecnologias utilizadas">
                 <span>n8n Self-Hosted</span>
                 <span>Docker</span>
-                <span>Ollama (Local LLM)</span>
+                <span>llama.cpp (Local LLM)</span>
                 <span>Python</span>
                 <span>Fedora Linux</span>
               </div>
@@ -497,8 +497,7 @@
               <div class="project-tags" aria-label="Tecnologias utilizadas">
                 <span>Jekyll Chirpy</span>
                 <span>Agente IA Autônomo</span>
-                <span>Gemini &amp; Ollama</span>
-                <span>NotebookLM (Vídeo B2B)</span>
+                <span>llama.cpp &amp; RAG</span>
                 <span>GitHub Actions CI/CD</span>
               </div>
             </div>
@@ -640,6 +639,162 @@
               </a>
             </div>
           </article>
+
+          <!-- 9. rpa-n8n-python -->
+          <article class="project-card" aria-labelledby="project-rpa-title">
+            <div class="project-thumb">
+              <img src="images/project-n8n.svg"
+                   alt="Arquitetura RPA de cotações diárias com orquestração n8n e worker Python FastAPI"
+                   width="800"
+                   height="420"
+                   loading="lazy">
+            </div>
+            <div class="project-card-header">
+              <span class="project-category"><i class="fa fa-cogs" aria-hidden="true"></i> IA &amp; Automação</span>
+            </div>
+            <div class="project-body">
+              <h3 id="project-rpa-title">rpa-n8n-python: Pipeline RPA de Cotações Diárias</h3>
+              <p>
+                Pipeline RPA B2B de ponta a ponta onde o <strong>n8n</strong> orquestra agendamentos, resumos no Telegram e alertas de erro enquanto um worker conteinerizado em <strong>Python (FastAPI)</strong> coleta cotações e gera relatórios <code>.xlsx</code>.
+              </p>
+              <div class="project-tags" aria-label="Tecnologias utilizadas">
+                <span>n8n</span>
+                <span>Python</span>
+                <span>FastAPI</span>
+                <span>Docker Compose</span>
+                <span>RPA</span>
+              </div>
+            </div>
+            <div class="project-footer">
+              <a href="https://github.com/marcos-data-engineer/rpa-n8n-python" target="_blank" rel="noopener noreferrer" class="project-link">
+                <i class="fa fa-github" aria-hidden="true"></i> Ver Repositório
+              </a>
+            </div>
+          </article>
+
+          <!-- 10. desafio-n8n-prompts -->
+          <article class="project-card" aria-labelledby="project-n8n-prompts-title">
+            <div class="project-thumb">
+              <img src="images/project-ai-data.svg"
+                   alt="Workflow n8n orientado a prompts estruturados para triagem de chamados"
+                   width="800"
+                   height="420"
+                   loading="lazy">
+            </div>
+            <div class="project-card-header">
+              <span class="project-category"><i class="fa fa-cogs" aria-hidden="true"></i> IA &amp; Automação</span>
+            </div>
+            <div class="project-body">
+              <h3 id="project-n8n-prompts-title">desafio-n8n-prompts: Triagem com Prompts no n8n</h3>
+              <p>
+                Blueprint de workflow <strong>n8n</strong> orientado a prompts estruturados para triagem automatizada de chamados de suporte, extraindo contexto, urgência e tags de categoria.
+              </p>
+              <div class="project-tags" aria-label="Tecnologias utilizadas">
+                <span>n8n</span>
+                <span>Prompt Engineering</span>
+                <span>Workflow Automation</span>
+                <span>JSON</span>
+              </div>
+            </div>
+            <div class="project-footer">
+              <a href="https://github.com/marcos-data-engineer/desafio-n8n-prompts" target="_blank" rel="noopener noreferrer" class="project-link">
+                <i class="fa fa-github" aria-hidden="true"></i> Ver Repositório
+              </a>
+            </div>
+          </article>
+
+          <!-- 11. pentaho-server-docker -->
+          <article class="project-card" aria-labelledby="project-pentaho-title">
+            <div class="project-thumb">
+              <img src="images/project-oracle-sql.svg"
+                   alt="Arquitetura conteinerizada do Pentaho Business Analytics Server 9.0 CE"
+                   width="800"
+                   height="420"
+                   loading="lazy">
+            </div>
+            <div class="project-card-header">
+              <span class="project-category"><i class="fa fa-database" aria-hidden="true"></i> Engenharia de Dados &amp; SQL</span>
+            </div>
+            <div class="project-body">
+              <h3 id="project-pentaho-title">pentaho-server-docker: Pentaho 9.0 CE Conteinerizado</h3>
+              <p>
+                Implantação Docker pronta para produção do <strong>Pentaho Server 9.0 CE</strong> em OpenJDK 8 com drivers JDBC Oracle/PostgreSQL, volumes persistentes e execução não-root.
+              </p>
+              <div class="project-tags" aria-label="Tecnologias utilizadas">
+                <span>Pentaho PDI</span>
+                <span>Docker</span>
+                <span>Oracle / PostgreSQL</span>
+                <span>ETL &amp; BI</span>
+              </div>
+            </div>
+            <div class="project-footer">
+              <a href="https://github.com/marcos-data-engineer/pentaho-server-docker" target="_blank" rel="noopener noreferrer" class="project-link">
+                <i class="fa fa-github" aria-hidden="true"></i> Ver Repositório
+              </a>
+            </div>
+          </article>
+
+          <!-- 12. enade-data-pipeline -->
+          <article class="project-card" aria-labelledby="project-enade-title">
+            <div class="project-thumb">
+              <img src="images/project-ai-data.svg"
+                   alt="Pipeline Python de ETL e análise de microdados públicos do ENADE"
+                   width="800"
+                   height="420"
+                   loading="lazy">
+            </div>
+            <div class="project-card-header">
+              <span class="project-category"><i class="fa fa-database" aria-hidden="true"></i> Engenharia de Dados &amp; SQL</span>
+            </div>
+            <div class="project-body">
+              <h3 id="project-enade-title">enade-data-pipeline: ETL &amp; Análise de Microdados Públicos</h3>
+              <p>
+                Pipeline em Python para extração, limpeza e estruturação dos microdados públicos do ENADE para análises reprodutíveis.
+              </p>
+              <div class="project-tags" aria-label="Tecnologias utilizadas">
+                <span>Python</span>
+                <span>Pandas</span>
+                <span>Data Engineering</span>
+                <span>Open Data</span>
+              </div>
+            </div>
+            <div class="project-footer">
+              <a href="https://github.com/marcos-data-engineer/enade-data-pipeline" target="_blank" rel="noopener noreferrer" class="project-link">
+                <i class="fa fa-github" aria-hidden="true"></i> Ver Repositório
+              </a>
+            </div>
+          </article>
+
+          <!-- 13. Web-Scraping-Diario-Oficial-DOU -->
+          <article class="project-card" aria-labelledby="project-dou-title">
+            <div class="project-thumb">
+              <img src="images/project-ai-data.svg"
+                   alt="Pipeline Python de web scraping para dados públicos do Diário Oficial da União DOU"
+                   width="800"
+                   height="420"
+                   loading="lazy">
+            </div>
+            <div class="project-card-header">
+              <span class="project-category"><i class="fa fa-database" aria-hidden="true"></i> Engenharia de Dados &amp; SQL</span>
+            </div>
+            <div class="project-body">
+              <h3 id="project-dou-title">Web-Scraping-Diario-Oficial-DOU: Extração Estruturada</h3>
+              <p>
+                Pipeline em Python para web scraping e extração estruturada de documentos públicos do Diário Oficial da União (DOU) em dataset local.
+              </p>
+              <div class="project-tags" aria-label="Tecnologias utilizadas">
+                <span>Python</span>
+                <span>BeautifulSoup</span>
+                <span>Web Scraping</span>
+                <span>Open Data</span>
+              </div>
+            </div>
+            <div class="project-footer">
+              <a href="https://github.com/marcos-data-engineer/Web-Scraping-Diario-Oficial-DOU" target="_blank" rel="noopener noreferrer" class="project-link">
+                <i class="fa fa-github" aria-hidden="true"></i> Ver Repositório
+              </a>
+            </div>
+          </article>
         </div>
 
         <div class="projects-more">
@@ -682,8 +837,8 @@
             <p class="skill-desc">Orquestração de fluxos autônomos e LLMs locais em conformidade com a LGPD.</p>
             <div class="skill-items">
               <span class="skill-badge">n8n (Self-Hosted)</span>
-              <span class="skill-badge">Ollama &amp; LLMs Locais</span>
-              <span class="skill-badge">Open WebUI</span>
+              <span class="skill-badge">llama.cpp &amp; LLMs Locais</span>
+              <span class="skill-badge">Hybrid FastAPI Gateways</span>
               <span class="skill-badge">Docker &amp; Containers</span>
               <span class="skill-badge">Python</span>
               <span class="skill-badge">Bash / Shell Scripting</span>
