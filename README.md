@@ -7,8 +7,8 @@ Professional website and technical portfolio of **Marcos Vasconcellos de Andrade
 ## Portfolio Sections
 
 - **Hero:** B2B executive positioning, impact highlights, and direct contact links.
-- **About Me:** 30+ years of experience in mission-critical Linux infrastructure, N2/N3 operations, Oracle SQL performance tuning, and self-hosted Private AI solutions (LGPD/GDPR).
-- **Experience & Education:** Independent B2B consulting and Federal Government infrastructure track record, plus Post-Graduate Degree in Data Engineering & AI Architecture (**XP Educação**) and Associate Degree in Internet Systems Technology (**IFB**).
+- **About Me:** Proven hands-on experience in mission-critical Linux infrastructure, L2/L3 operations, Oracle SQL performance tuning, and self-hosted Private AI solutions (LGPD/GDPR).
+- **Experience & Education:** Independent B2B consulting (`Data Architecture & AI Insights`) covering enterprise Linux, data engineering, and workflow automation, plus Post-Graduate Degree in Data Engineering & AI Architecture (**XP Educação**) and Associate Degree in Internet Systems Technology (**IFB**).
 - **Featured Projects:**
   - [`n8n-workflows`](https://github.com/marcos-data-engineer/n8n-workflows): Self-hosted `n8n` B2B automation pipelines in Docker with local Private AI (`llama.cpp`).
   - [`homelab-ai-cluster`](https://github.com/marcos-data-engineer/homelab-ai-cluster): Multi-node distributed Private AI cluster (`llama.cpp` + RAG), Wayland KVM, and PipeWire audio.
