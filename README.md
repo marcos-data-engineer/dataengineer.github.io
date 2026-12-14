@@ -1,44 +1,41 @@
-# Portfólio de Marcos Vasconcellos de Andrade
+# Portfolio — Marcos Vasconcellos de Andrade
 
-Site profissional e portfólio técnico de **Marcos Vasconcellos de Andrade** — Consultor de TI & Especialista em Soluções Autônomas | Infraestrutura Linux, Suporte N2/N3, Engenharia de Dados & IA Privada (Ollama).
+Professional website and technical portfolio of **Marcos Vasconcellos de Andrade** — Data Engineer & Applied AI Architect | Private LLMs (`llama.cpp`), B2B Automation (`n8n`, Python, Docker), Oracle SQL & Enterprise Linux Infrastructure.
 
-**Acesse:** [marcos-data-engineer.github.io](https://marcos-data-engineer.github.io/)
+**Live site:** [marcos-data-engineer.github.io/dataengineer.github.io](https://marcos-data-engineer.github.io/dataengineer.github.io/)
 
-## Seções do Portfólio
+## Portfolio Sections
 
-- **Apresentação (Hero):** posicionamento executivo B2B, indicadores de impacto e canais rápidos.
-- **Sobre Mim:** resumo da trajetória em infraestrutura crítica, suporte N2/N3, hardening Linux, Oracle SQL e soluções autônomas com IA Privada (LGPD/GDPR).
-- **Experiência & Formação:** histórico de atuação como Consultor de TI Autônomo e Especialista no Governo Federal, além da Pós-Graduação em Engenharia e Arquitetura de Dados com IA (XP Educação) e Graduação em Sistemas para Internet (IFB).
-- **Projetos em Destaque:**
-  - [`n8n-workflows`](https://github.com/marcos-data-engineer/n8n-workflows): Pipelines autônomos de automação, containers Docker e agentes de IA locais (Ollama).
-  - [`gdrive-sync`](https://github.com/marcos-data-engineer/gdrive-sync): Sincronização bidirecional resiliente no Linux com `rclone bisync`, `inotify-tools` e `systemd`.
-  - [`Blog: Arquitetura de Dados & IA`](https://marcos-data-engineer.github.io/blog/): Portal técnico e pipeline autônomo de publicação com Jekyll Chirpy, Agente Python e resumos em vídeo.
-  - [`sysadmin-linux-scripts`](https://github.com/marcos-data-engineer/sysadmin-linux-scripts): Scripts de monitoramento, diagnóstico N2/N3 e backup automatizado em Bash.
-  - [`CO2-Calculator (EcoTrack)`](https://github.com/marcos-data-engineer/CO2-Calculator): Aplicação web reativa em Vue.js 3, Vite e APIs RESTful (OpenStreetMap/OSRM).
-  - [`Agentes de IA & Engenharia de Dados`](https://github.com/marcos-data-engineer/desafio-dio-gemini-notebook-agentes-ia): Arquitetura de Segundo Cérebro com IA e pipelines Apache Airflow.
-- **Matriz de Competências Técnicas:** Infraestrutura & Linux, Automação & IA Privada, Engenharia de Dados & SQL, e Governança & Práticas de TI (ITIL/LGPD).
-- **Contato:** canais diretos e formulário integrado ao Formspree.
+- **Hero:** B2B executive positioning, impact highlights, and direct contact links.
+- **About Me:** 30+ years of experience in mission-critical Linux infrastructure, N2/N3 operations, Oracle SQL performance tuning, and self-hosted Private AI solutions (LGPD/GDPR).
+- **Experience & Education:** Independent B2B consulting and Federal Government infrastructure track record, plus Post-Graduate Degree in Data Engineering & AI Architecture (**XP Educação**) and Associate Degree in Internet Systems Technology (**IFB**).
+- **Featured Projects:**
+  - [`n8n-workflows`](https://github.com/marcos-data-engineer/n8n-workflows): Self-hosted `n8n` B2B automation pipelines in Docker with local Private AI (`llama.cpp`).
+  - [`homelab-ai-cluster`](https://github.com/marcos-data-engineer/homelab-ai-cluster): Multi-node distributed Private AI cluster (`llama.cpp` + RAG), Wayland KVM, and PipeWire audio.
+  - [`gdrive-sync`](https://github.com/marcos-data-engineer/gdrive-sync): Resilient bidirectional Linux sync with `rclone bisync`, `inotify-tools`, and `systemd`.
+  - [`Data Architecture & AI Insights (Blog)`](https://marcos-data-engineer.github.io/blog/): Technical blog built with Jekyll Chirpy covering Data Engineering, Private AI, and Linux.
+  - [`sysadmin-linux-scripts`](https://github.com/marcos-data-engineer/sysadmin-linux-scripts): Bash and Python scripts for Linux monitoring, N2/N3 diagnostics, and automated backups.
+  - [`CO2-Calculator (EcoTrack)`](https://github.com/marcos-data-engineer/CO2-Calculator): Reactive Vue.js 3 & Vite web app powered by OpenStreetMap/OSRM REST APIs.
+- **Technical Skills Matrix:** Enterprise Linux, B2B Automation & Private AI, Data Engineering & Oracle SQL, and IT Governance (ITIL/LGPD).
+- **Contact:** Direct channels and Formspree contact form.
 
-## Tecnologias
+## Technologies
 
-- HTML5 semântico, CSS3 moderno (Grid/Flexbox, variáveis nativas) e JavaScript puro (Vanilla JS).
-- Tipografia técnica combinando **Inter** (leitura fluida) e **Chivo Mono** (identidade de engenharia/terminal).
-- SEO avançado com Open Graph, Twitter Cards e dados estruturados JSON-LD (`Schema.org`).
-- Conformidade de privacidade com carregamento condicional do Google Analytics mediante consentimento.
+- Semantic HTML5, modern CSS3 (Grid/Flexbox, custom properties), and Vanilla JavaScript.
+- Typography pairing **Inter** and **Chivo Mono**.
+- SEO with Open Graph, Twitter Cards, and JSON-LD (`Schema.org`) structured data.
+- Privacy-compliant conditional Google Analytics loading based on user consent.
 
-## Executar localmente
-
-Na raiz do repositório, execute:
+## Run Locally
 
 ```bash
 python3 -m http.server 8000
 ```
+Open `http://localhost:8000` in your browser.
 
-Acesse `http://localhost:8000` no navegador.
+## Contact & License
 
-## Contato e Licença
-
-- **E-mail:** [contact.marcos.dataengineer@gmail.com](mailto:contact.marcos.dataengineer@gmail.com)
+- **Email:** [contact.marcos.dataengineer@gmail.com](mailto:contact.marcos.dataengineer@gmail.com)
 - **LinkedIn:** [linkedin.com/in/marcos-data-engineer](https://www.linkedin.com/in/marcos-data-engineer)
 - **GitHub:** [github.com/marcos-data-engineer](https://github.com/marcos-data-engineer)
-- **Licença:** [GPL-3.0](LICENSE)
+- **License:** [GPL-3.0](LICENSE)
