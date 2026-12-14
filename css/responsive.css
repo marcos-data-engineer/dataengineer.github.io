@@ -1,16 +1,4 @@
 @media (min-width: 768px) {
-  .mobile-menu-icon {
-    display: none;
-  }
-
-  header nav {
-    display: block;
-  }
-
-  .mobile-menu {
-    display: none !important;
-  }
-
   .hero-metrics {
     grid-template-columns: repeat(3, minmax(0, 1fr));
   }
@@ -26,6 +14,37 @@
 
   .contact-wrapper {
     grid-template-columns: 1fr 1.25fr;
+  }
+}
+
+@media (min-width: 1240px) {
+  .mobile-menu-icon {
+    display: none;
+  }
+
+  header nav {
+    display: block;
+  }
+
+  .mobile-menu {
+    display: none !important;
+  }
+}
+
+@media (min-width: 1240px) and (max-width: 1380px) {
+  header ul {
+    gap: 0.4rem;
+  }
+
+  header nav a {
+    padding: 0.6rem 0.8rem;
+    font-size: 1.3rem;
+  }
+
+  .lang-switch {
+    margin-left: 0.4rem;
+    padding: 0.3rem 0.55rem;
+    font-size: 1.05rem;
   }
 }
 

@@ -210,17 +210,19 @@ header nav a.nav-cta:focus {
 .lang-switch {
     display: inline-flex;
     align-items: center;
-    gap: 0.4rem;
-    margin-left: 0.8rem;
-    padding: 0.4rem 0.9rem;
+    gap: 0.25rem;
+    margin-left: 0.6rem;
+    padding: 0.35rem 0.7rem;
     background: rgba(15, 23, 42, 0.9);
     border: 1px solid var(--color-border);
     border-radius: 999px;
-    font-size: 1.25rem;
+    font-size: 1.15rem;
+    white-space: nowrap;
+    flex-shrink: 0;
 }
 
 .lang-switch .lang-item {
-    padding: 0.2rem 0.4rem;
+    padding: 0.2rem 0.35rem;
     border-radius: 4px;
     color: var(--color-subtle);
     font-weight: 600;
@@ -244,7 +246,8 @@ header nav a.nav-cta:focus {
 
 .mobile-lang-switch {
     display: flex;
-    gap: 1.4rem;
+    flex-wrap: wrap;
+    gap: 0.8rem;
     margin-top: 1.2rem;
     padding-top: 1.6rem;
     border-top: 1px solid var(--color-border);
@@ -252,8 +255,8 @@ header nav a.nav-cta:focus {
 
 .mobile-lang-switch .lang-item {
     font-family: var(--font-mono);
-    font-size: 1.5rem;
-    padding: 0.6rem 1.2rem;
+    font-size: 1.35rem;
+    padding: 0.5rem 0.95rem;
     border-radius: var(--radius-sm);
     border: 1px solid var(--color-border);
     color: var(--color-muted);
