@@ -394,14 +394,14 @@
             <div class="project-body">
               <h3 id="project-homelab-title">Homelab AI Cluster: On-Premise Distributed Infrastructure</h3>
               <p>
-                Multi-node distributed architecture for **Private AI inference (Ollama)**, offloading vector embeddings and RAG processing (<code>bge-m3</code>) to a dedicated satellite node. Features seamless wireless KVM on **GNOME Wayland (Deskflow)** with auto-approved portal capture via <code>Atspi</code>, and sample-accurate multi-room audio streaming (PipeWire + Snapcast).
+                Multi-node distributed architecture for <strong>Private AI inference (<code>llama.cpp</code>)</strong>, offloading 2-stage RAG embeddings and reranking (<code>bge-m3</code>) to a dedicated satellite node. Features seamless wireless KVM on <strong>GNOME Wayland (Deskflow)</strong> with auto-approved portal capture via <code>Atspi</code>, and sample-accurate multi-room audio streaming (PipeWire + Snapcast).
               </p>
               <div class="project-tags" aria-label="Technologies used">
                 <span>Fedora Linux (Wayland)</span>
-                <span>Ollama Cluster (GPU)</span>
+                <span>llama.cpp Cluster (GPU)</span>
+                <span>Hybrid FastAPI Gateway</span>
                 <span>Deskflow (libei)</span>
                 <span>PipeWire &amp; Snapcast</span>
-                <span>Open WebUI Docker</span>
                 <span>Python &amp; systemd</span>
               </div>
             </div>
@@ -416,24 +416,24 @@
           <article class="project-card featured" aria-labelledby="project-n8n-title">
             <div class="project-thumb">
               <img src="../images/project-n8n.svg"
-                   alt="Architecture diagram of n8n Workflows with Docker and local Ollama LLM"
+                   alt="Architecture diagram of n8n Workflows with Docker and local llama.cpp LLM"
                    width="800"
                    height="420"
                    loading="lazy">
             </div>
             <div class="project-card-header">
-              <span class="project-category"><i class="fa fa-cogs" aria-hidden="true"></i> Automation &amp; Private AI</span>
+              <span class="project-category"><i class="fa fa-cogs" aria-hidden="true"></i> AI &amp; Automation</span>
               <span class="project-status">Featured</span>
             </div>
             <div class="project-body">
               <h3 id="project-n8n-title">n8n Workflows: Enterprise Data &amp; AI Automation</h3>
               <p>
-                Enterprise automation hub powered by <strong>Self-Hosted n8n</strong> and Docker. Streamlines workflows across cloud services, eliminates repetitive manual tasks, and runs local AI agents via <strong>Ollama</strong> for zero-API-cost data processing with full privacy compliance (GDPR/LGPD).
+                Enterprise automation hub powered by <strong>Self-Hosted n8n</strong> and Docker. Streamlines B2B workflows across APIs, eliminates repetitive manual tasks, and runs local AI agents via <strong><code>llama.cpp</code></strong> for zero-API-cost data processing with full privacy compliance (GDPR/LGPD).
               </p>
               <div class="project-tags" aria-label="Technologies used">
                 <span>n8n Self-Hosted</span>
                 <span>Docker</span>
-                <span>Ollama (Local LLM)</span>
+                <span>llama.cpp (Local LLM)</span>
                 <span>Python</span>
                 <span>Fedora Linux</span>
               </div>
@@ -498,8 +498,7 @@
               <div class="project-tags" aria-label="Technologies used">
                 <span>Jekyll Chirpy</span>
                 <span>Autonomous AI Agent</span>
-                <span>Gemini &amp; Ollama</span>
-                <span>NotebookLM (B2B Video)</span>
+                <span>llama.cpp &amp; RAG</span>
                 <span>GitHub Actions CI/CD</span>
               </div>
             </div>
@@ -637,6 +636,162 @@
             </div>
             <div class="project-footer">
               <a href="https://github.com/marcos-data-engineer/advanced-sql-oracle-lab" target="_blank" rel="noopener noreferrer" class="project-link">
+                <i class="fa fa-github" aria-hidden="true"></i> View Repository
+              </a>
+            </div>
+          </article>
+
+          <!-- 9. rpa-n8n-python -->
+          <article class="project-card" aria-labelledby="project-rpa-title">
+            <div class="project-thumb">
+              <img src="../images/project-n8n.svg"
+                   alt="Daily FX quotes RPA architecture combining n8n orchestration and Python FastAPI worker"
+                   width="800"
+                   height="420"
+                   loading="lazy">
+            </div>
+            <div class="project-card-header">
+              <span class="project-category"><i class="fa fa-cogs" aria-hidden="true"></i> AI &amp; Automation</span>
+            </div>
+            <div class="project-body">
+              <h3 id="project-rpa-title">rpa-n8n-python: Daily FX Quotes RPA Pipeline</h3>
+              <p>
+                End-to-end B2B RPA pipeline where <strong>n8n</strong> orchestrates schedules, Telegram summaries, and error alerts while a containerized <strong>Python (FastAPI)</strong> worker fetches FX quotes and generates Excel (<code>.xlsx</code>) reports.
+              </p>
+              <div class="project-tags" aria-label="Technologies used">
+                <span>n8n</span>
+                <span>Python</span>
+                <span>FastAPI</span>
+                <span>Docker Compose</span>
+                <span>RPA</span>
+              </div>
+            </div>
+            <div class="project-footer">
+              <a href="https://github.com/marcos-data-engineer/rpa-n8n-python" target="_blank" rel="noopener noreferrer" class="project-link">
+                <i class="fa fa-github" aria-hidden="true"></i> View Repository
+              </a>
+            </div>
+          </article>
+
+          <!-- 10. desafio-n8n-prompts -->
+          <article class="project-card" aria-labelledby="project-n8n-prompts-title">
+            <div class="project-thumb">
+              <img src="../images/project-ai-data.svg"
+                   alt="Structured prompt engineering workflow for n8n IT ticket triage"
+                   width="800"
+                   height="420"
+                   loading="lazy">
+            </div>
+            <div class="project-card-header">
+              <span class="project-category"><i class="fa fa-cogs" aria-hidden="true"></i> AI &amp; Automation</span>
+            </div>
+            <div class="project-body">
+              <h3 id="project-n8n-prompts-title">desafio-n8n-prompts: Structured Prompt Triage in n8n</h3>
+              <p>
+                Prompt-driven <strong>n8n</strong> workflow blueprint for automated IT support ticket triage, extracting context, urgency, and category tags before routing to ticketing tools.
+              </p>
+              <div class="project-tags" aria-label="Technologies used">
+                <span>n8n</span>
+                <span>Prompt Engineering</span>
+                <span>Workflow Automation</span>
+                <span>JSON</span>
+              </div>
+            </div>
+            <div class="project-footer">
+              <a href="https://github.com/marcos-data-engineer/desafio-n8n-prompts" target="_blank" rel="noopener noreferrer" class="project-link">
+                <i class="fa fa-github" aria-hidden="true"></i> View Repository
+              </a>
+            </div>
+          </article>
+
+          <!-- 11. pentaho-server-docker -->
+          <article class="project-card" aria-labelledby="project-pentaho-title">
+            <div class="project-thumb">
+              <img src="../images/project-oracle-sql.svg"
+                   alt="Containerized Pentaho Business Analytics Server 9.0 CE architecture"
+                   width="800"
+                   height="420"
+                   loading="lazy">
+            </div>
+            <div class="project-card-header">
+              <span class="project-category"><i class="fa fa-database" aria-hidden="true"></i> Data Engineering &amp; SQL</span>
+            </div>
+            <div class="project-body">
+              <h3 id="project-pentaho-title">pentaho-server-docker: Containerized Pentaho 9.0 CE</h3>
+              <p>
+                Production-ready Docker deployment of <strong>Pentaho Server 9.0 CE</strong> on OpenJDK 8 with pre-configured Oracle/PostgreSQL JDBC drivers, persistent volumes, and non-root execution.
+              </p>
+              <div class="project-tags" aria-label="Technologies used">
+                <span>Pentaho PDI</span>
+                <span>Docker</span>
+                <span>Oracle / PostgreSQL</span>
+                <span>ETL &amp; BI</span>
+              </div>
+            </div>
+            <div class="project-footer">
+              <a href="https://github.com/marcos-data-engineer/pentaho-server-docker" target="_blank" rel="noopener noreferrer" class="project-link">
+                <i class="fa fa-github" aria-hidden="true"></i> View Repository
+              </a>
+            </div>
+          </article>
+
+          <!-- 12. enade-data-pipeline -->
+          <article class="project-card" aria-labelledby="project-enade-title">
+            <div class="project-thumb">
+              <img src="../images/project-ai-data.svg"
+                   alt="ENADE public education microdata ETL and analytics pipeline in Python"
+                   width="800"
+                   height="420"
+                   loading="lazy">
+            </div>
+            <div class="project-card-header">
+              <span class="project-category"><i class="fa fa-database" aria-hidden="true"></i> Data Engineering &amp; SQL</span>
+            </div>
+            <div class="project-body">
+              <h3 id="project-enade-title">enade-data-pipeline: Public Microdata ETL &amp; Analytics</h3>
+              <p>
+                Python data pipeline for extracting, cleaning, and structuring Brazilian ENADE public education microdata for reproducible analytical reporting.
+              </p>
+              <div class="project-tags" aria-label="Technologies used">
+                <span>Python</span>
+                <span>Pandas</span>
+                <span>Data Engineering</span>
+                <span>Open Data</span>
+              </div>
+            </div>
+            <div class="project-footer">
+              <a href="https://github.com/marcos-data-engineer/enade-data-pipeline" target="_blank" rel="noopener noreferrer" class="project-link">
+                <i class="fa fa-github" aria-hidden="true"></i> View Repository
+              </a>
+            </div>
+          </article>
+
+          <!-- 13. Web-Scraping-Diario-Oficial-DOU -->
+          <article class="project-card" aria-labelledby="project-dou-title">
+            <div class="project-thumb">
+              <img src="../images/project-ai-data.svg"
+                   alt="Python web scraping pipeline for Brazil Official Gazette DOU public datasets"
+                   width="800"
+                   height="420"
+                   loading="lazy">
+            </div>
+            <div class="project-card-header">
+              <span class="project-category"><i class="fa fa-database" aria-hidden="true"></i> Data Engineering &amp; SQL</span>
+            </div>
+            <div class="project-body">
+              <h3 id="project-dou-title">Web-Scraping-Diario-Oficial-DOU: Public Gazette Extraction</h3>
+              <p>
+                Python web scraping and structured data extraction pipeline for synchronizing public documents from Brazil's Official Gazette (DOU) into a local dataset.
+              </p>
+              <div class="project-tags" aria-label="Technologies used">
+                <span>Python</span>
+                <span>BeautifulSoup</span>
+                <span>Web Scraping</span>
+                <span>Open Data</span>
+              </div>
+            </div>
+            <div class="project-footer">
+              <a href="https://github.com/marcos-data-engineer/Web-Scraping-Diario-Oficial-DOU" target="_blank" rel="noopener noreferrer" class="project-link">
                 <i class="fa fa-github" aria-hidden="true"></i> View Repository
               </a>
             </div>
