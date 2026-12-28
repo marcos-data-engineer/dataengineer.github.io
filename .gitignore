@@ -55,3 +55,13 @@ CLAUDE.md
 .antigravityignore
 .gemini/
 .agent/
+
+# Temporary files
+*.tmp
+.*.lock
+*.~lock*
+
+# Temporary files
+*.tmp
+.*.lock
+*.~lock*
