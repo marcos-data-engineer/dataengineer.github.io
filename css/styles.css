@@ -1307,3 +1307,9 @@ footer {
         transition-duration: 0.01ms !important;
     }
 }
+
+/* Remove browser focus ring on anchor-targeted sections */
+section[tabindex="-1"]:focus,
+.section-container:focus {
+  outline: none;
+}

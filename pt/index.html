@@ -390,107 +390,126 @@
         </div>
 
         <div class="projects-grid">
-          <!-- 1. homelab-ai-cluster -->
-          <article class="project-card featured" aria-labelledby="project-homelab-title">
+          <article class="project-card" aria-labelledby="project-appsec-mentor-title">
             <div class="project-thumb">
-              <img src="../images/project-homelab-cluster.svg"
-                   alt="Arquitetura do cluster distribuído de Homelab com nós Master Workstation e Satellite Notebook"
+              <img src="../images/project-ai-agents.svg"
+                   alt="DIO Agent Mentor de Cibersegurança e AppSec com tríade CIA e MITRE ATT&amp;CK"
                    width="800"
                    height="420"
                    loading="lazy">
             </div>
             <div class="project-card-header">
-              <span class="project-category"><i class="fa fa-cubes" aria-hidden="true"></i> IA Privada &amp; Cluster Linux</span>
-              <span class="project-status">Destaque</span>
+              <span class="project-category"><i class="fa fa-shield" aria-hidden="true"></i> Cibersegurança &amp; IA</span>
             </div>
             <div class="project-body">
-              <h3 id="project-homelab-title">Homelab AI Cluster: Infraestrutura Distribuída On-Premise</h3>
+              <h3 id="project-appsec-mentor-title">dio-agent-security-mentor: Mentor de IA em Cibersegurança &amp; AppSec</h3>
               <p>
-                Arquitetura distribuída multi-nó para inferência de <strong>IA Privada (<code>llama.cpp</code>)</strong>, descarregando tarefas de RAG 2 estágios e embeddings (<code>bge-m3</code>) em nó satélite. Conta com KVM sem fio no <strong>GNOME Wayland (Deskflow)</strong> com auto-aprovação de portal via <code>Atspi</code> e streaming de áudio sem perdas multi-sala (PipeWire + Snapcast).
+                Mentor defensivo de IA (<strong>GuardAI</strong>) voltado para Shift-Left / DevSecOps, com análise estruturada de risco baseada na <strong>tríade CIA</strong>, classificação CWE e remediação conectada ao <strong>MITRE ATT&amp;CK</strong>.
               </p>
               <div class="project-tags" aria-label="Tecnologias utilizadas">
-                <span>Fedora Linux (Wayland)</span>
-                <span>llama.cpp Cluster (GPU)</span>
-                <span>Hybrid FastAPI Gateway</span>
-                <span>Deskflow (libei)</span>
-                <span>PipeWire &amp; Snapcast</span>
-                <span>Python &amp; systemd</span>
+                <span>AppSec</span>
+                <span>MITRE ATT&amp;CK</span>
+                <span>Agentes de IA</span>
+                <span>DevSecOps</span>
               </div>
             </div>
             <div class="project-footer">
-              <a href="https://github.com/marcos-data-engineer/homelab-ai-cluster" target="_blank" rel="noopener noreferrer" class="project-link">
+              <a href="https://github.com/marcos-data-engineer/dio-agent-security-mentor" target="_blank" rel="noopener noreferrer" class="project-link">
                 <i class="fa fa-github" aria-hidden="true"></i> Ver Repositório
               </a>
             </div>
           </article>
 
-          <!-- 2. n8n-workflows -->
-          <article class="project-card featured" aria-labelledby="project-n8n-title">
+          <article class="project-card" aria-labelledby="project-malware-title">
             <div class="project-thumb">
-              <img src="../images/project-n8n.svg"
-                   alt="Diagrama de arquitetura do projeto n8n Workflows com Docker e llama.cpp local"
+              <img src="../images/project-ai-data.svg"
+                   alt="Relatório de análise de segurança de malware usando ambientes isolados"
                    width="800"
                    height="420"
                    loading="lazy">
             </div>
             <div class="project-card-header">
-              <span class="project-category"><i class="fa fa-cogs" aria-hidden="true"></i> IA &amp; Automação</span>
-              <span class="project-status">Destaque</span>
+              <span class="project-category"><i class="fa fa-shield" aria-hidden="true"></i> Cibersegurança &amp; Análise</span>
             </div>
             <div class="project-body">
-              <h3 id="project-n8n-title">n8n Workflows: Enterprise Data &amp; AI Automation</h3>
+              <h3 id="project-malware-title">Laboratório de Segurança: Relatório de Análise de Malware</h3>
               <p>
-                Hub de automações corporativas inteligentes com <strong>n8n Self-Hosted</strong> e Docker. Conecta serviços e APIs, otimiza processos manuais e integra agentes de IA locais via <strong><code>llama.cpp</code></strong> para análise e geração de dados com custo operacional zero de API e privacidade total (LGPD).
+                Relatório de execução laboratorial detalhando a análise forense de malware simulado em ambientes isolados. Inclui metodologia, identificação de comportamento e estratégias de mitigação para resposta a incidentes.
               </p>
               <div class="project-tags" aria-label="Tecnologias utilizadas">
-                <span>n8n Self-Hosted</span>
-                <span>Docker</span>
-                <span>llama.cpp (Local LLM)</span>
-                <span>Python</span>
-                <span>Fedora Linux</span>
+                <span>Cibersegurança</span>
+                <span>Resposta a Incidentes</span>
+                <span>Análise de Malware</span>
+                <span>Ambientes Isolados</span>
               </div>
             </div>
             <div class="project-footer">
-              <a href="https://github.com/marcos-data-engineer/n8n-workflows" target="_blank" rel="noopener noreferrer" class="project-link">
+              <a href="https://github.com/marcos-data-engineer/projeto-dio-seguranca-analise-malware" target="_blank" rel="noopener noreferrer" class="project-link">
                 <i class="fa fa-github" aria-hidden="true"></i> Ver Repositório
               </a>
             </div>
           </article>
 
-          <!-- 2. gdrive-sync -->
-          <article class="project-card featured" aria-labelledby="project-gdrive-title">
+          <article class="project-card" aria-labelledby="project-medusa-lab-title">
             <div class="project-thumb">
-              <img src="../images/project-gdrive.svg"
-                   alt="Fluxo de sincronização bidirecional gdrive-sync com rclone bisync, inotifywait e systemd"
+              <img src="../images/linux_sysadmin.png"
+                   alt="Laboratório isolado com Kali Linux e Medusa para auditoria de autenticação"
                    width="800"
                    height="420"
                    loading="lazy">
             </div>
             <div class="project-card-header">
-              <span class="project-category"><i class="fa fa-terminal" aria-hidden="true"></i> Infraestrutura Linux &amp; Daemons</span>
-              <span class="project-status">Destaque</span>
+              <span class="project-category"><i class="fa fa-shield" aria-hidden="true"></i> Cibersegurança &amp; Linux</span>
             </div>
             <div class="project-body">
-              <h3 id="project-gdrive-title">gdrive-sync: Sincronização Bidirecional Resiliente</h3>
+              <h3 id="project-medusa-lab-title">desafio-dio-medusa-brute-force: Laboratório de Auditoria de Autenticação</h3>
               <p>
-                Solução resiliente de sincronização em tempo real e proteção contínua de arquivos entre Linux e Google Drive. Opera em segundo plano via daemons <code>systemd</code>, prevenindo perda de dados e resolvendo conflitos de forma automatizada com <code>rclone bisync</code>.
+                Laboratório virtual isolado em rede Host-Only (<strong>Kali Linux</strong> + Metasploitable 2 / DVWA) com enumeração via Nmap, testes de autenticação com <strong>Medusa</strong> em FTP, HTTP e SMB e controles defensivos de mitigação.
               </p>
               <div class="project-tags" aria-label="Tecnologias utilizadas">
-                <span>Bash Scripting</span>
-                <span>systemd</span>
-                <span>rclone bisync</span>
-                <span>inotify-tools</span>
-                <span>Linux Hardening</span>
+                <span>Kali Linux</span>
+                <span>Medusa</span>
+                <span>Nmap</span>
+                <span>Segurança de Redes</span>
               </div>
             </div>
             <div class="project-footer">
-              <a href="https://github.com/marcos-data-engineer/gdrive-sync" target="_blank" rel="noopener noreferrer" class="project-link">
+              <a href="https://github.com/marcos-data-engineer/desafio-dio-medusa-brute-force" target="_blank" rel="noopener noreferrer" class="project-link">
                 <i class="fa fa-github" aria-hidden="true"></i> Ver Repositório
               </a>
             </div>
           </article>
 
-          <!-- 3. Blog: Arquitetura de Dados & IA -->
+          <article class="project-card" aria-labelledby="project-guardduty-title">
+            <div class="project-thumb">
+              <img src="../images/project-ai-data.svg"
+                   alt="Framework de prompts estruturados para investigação no Amazon GuardDuty"
+                   width="800"
+                   height="420"
+                   loading="lazy">
+            </div>
+            <div class="project-card-header">
+              <span class="project-category"><i class="fa fa-shield" aria-hidden="true"></i> Segurança Cloud &amp; IA</span>
+            </div>
+            <div class="project-body">
+              <h3 id="project-guardduty-title">desafio-guardduty-prompts: Investigação no Amazon GuardDuty</h3>
+              <p>
+                Framework estruturado de engenharia de prompts (do alerta à resposta) para acelerar a triagem, análise de causa raiz e resposta a incidentes em achados de segurança do <strong>Amazon GuardDuty</strong>.
+              </p>
+              <div class="project-tags" aria-label="Tecnologias utilizadas">
+                <span>AWS GuardDuty</span>
+                <span>Engenharia de Prompts</span>
+                <span>SOC</span>
+                <span>Resposta a Incidentes</span>
+              </div>
+            </div>
+            <div class="project-footer">
+              <a href="https://github.com/marcos-data-engineer/desafio-guardduty-prompts" target="_blank" rel="noopener noreferrer" class="project-link">
+                <i class="fa fa-github" aria-hidden="true"></i> Ver Repositório
+              </a>
+            </div>
+          </article>
+
           <article class="project-card" aria-labelledby="project-blog-title">
             <div class="project-thumb">
               <img src="../images/blog.jpg"
@@ -524,7 +543,36 @@
             </div>
           </article>
 
-          <!-- 4. sysadmin-linux-scripts -->
+          <article class="project-card" aria-labelledby="project-enade-title">
+            <div class="project-thumb">
+              <img src="../images/project-ai-data.svg"
+                   alt="Pipeline Python de ETL e análise de microdados públicos do ENADE"
+                   width="800"
+                   height="420"
+                   loading="lazy">
+</div>
+            <div class="project-card-header">
+              <span class="project-category"><i class="fa fa-database" aria-hidden="true"></i> Engenharia de Dados &amp; SQL</span>
+            </div>
+            <div class="project-body">
+              <h3 id="project-enade-title">enade-data-pipeline: ETL &amp; Análise de Microdados Públicos</h3>
+              <p>
+                Pipeline em Python para extração, limpeza e estruturação dos microdados públicos do ENADE para análises reprodutíveis.
+              </p>
+              <div class="project-tags" aria-label="Tecnologias utilizadas">
+                <span>Python</span>
+                <span>Pandas</span>
+                <span>Data Engineering</span>
+                <span>Open Data</span>
+              </div>
+            </div>
+            <div class="project-footer">
+              <a href="https://github.com/marcos-data-engineer/enade-data-pipeline" target="_blank" rel="noopener noreferrer" class="project-link">
+                <i class="fa fa-github" aria-hidden="true"></i> Ver Repositório
+              </a>
+            </div>
+          </article>
+
           <article class="project-card" aria-labelledby="project-sysadmin-title">
             <div class="project-thumb">
               <img src="../images/linux_sysadmin.png"
@@ -556,7 +604,6 @@
             </div>
           </article>
 
-          <!-- 5. CO2-Calculator (EcoTrack) -->
           <article class="project-card" aria-labelledby="project-co2-title">
             <div class="project-thumb">
               <img src="../images/project-co2.svg"
@@ -588,7 +635,38 @@
             </div>
           </article>
 
-          <!-- 6. Engenharia de Dados: Airflow & Stock Analysis -->
+          <article class="project-card featured" aria-labelledby="project-gdrive-title">
+            <div class="project-thumb">
+              <img src="../images/project-gdrive.svg"
+                   alt="Fluxo de sincronização bidirecional gdrive-sync com rclone bisync, inotifywait e systemd"
+                   width="800"
+                   height="420"
+                   loading="lazy">
+            </div>
+            <div class="project-card-header">
+              <span class="project-category"><i class="fa fa-terminal" aria-hidden="true"></i> Infraestrutura Linux &amp; Daemons</span>
+              <span class="project-status">Destaque</span>
+            </div>
+            <div class="project-body">
+              <h3 id="project-gdrive-title">gdrive-sync: Sincronização Bidirecional Resiliente</h3>
+              <p>
+                Solução resiliente de sincronização em tempo real e proteção contínua de arquivos entre Linux e Google Drive. Opera em segundo plano via daemons <code>systemd</code>, prevenindo perda de dados e resolvendo conflitos de forma automatizada com <code>rclone bisync</code>.
+              </p>
+              <div class="project-tags" aria-label="Tecnologias utilizadas">
+                <span>Bash Scripting</span>
+                <span>systemd</span>
+                <span>rclone bisync</span>
+                <span>inotify-tools</span>
+                <span>Linux Hardening</span>
+              </div>
+            </div>
+            <div class="project-footer">
+              <a href="https://github.com/marcos-data-engineer/gdrive-sync" target="_blank" rel="noopener noreferrer" class="project-link">
+                <i class="fa fa-github" aria-hidden="true"></i> Ver Repositório
+              </a>
+            </div>
+          </article>
+
           <article class="project-card" aria-labelledby="project-airflow-title">
             <div class="project-thumb">
               <img src="../images/project-airflow.png"
@@ -621,7 +699,131 @@
             </div>
           </article>
 
-          <!-- 8. Advanced Enterprise SQL & PL/SQL Architecture -->
+          <article class="project-card featured" aria-labelledby="project-homelab-title">
+            <div class="project-thumb">
+              <img src="../images/project-homelab-cluster.svg"
+                   alt="Arquitetura do cluster distribuído de Homelab com nós Master Workstation e Satellite Notebook"
+                   width="800"
+                   height="420"
+                   loading="lazy">
+            </div>
+            <div class="project-card-header">
+              <span class="project-category"><i class="fa fa-cubes" aria-hidden="true"></i> IA Privada &amp; Cluster Linux</span>
+              <span class="project-status">Destaque</span>
+            </div>
+            <div class="project-body">
+              <h3 id="project-homelab-title">Homelab AI Cluster: Infraestrutura Distribuída On-Premise</h3>
+              <p>
+                Arquitetura distribuída multi-nó para inferência de <strong>IA Privada (<code>llama.cpp</code>)</strong>, descarregando tarefas de RAG 2 estágios e embeddings (<code>bge-m3</code>) em nó satélite. Conta com KVM sem fio no <strong>GNOME Wayland (Deskflow)</strong> com auto-aprovação de portal via <code>Atspi</code> e streaming de áudio sem perdas multi-sala (PipeWire + Snapcast).
+              </p>
+              <div class="project-tags" aria-label="Tecnologias utilizadas">
+                <span>Fedora Linux (Wayland)</span>
+                <span>llama.cpp Cluster (GPU)</span>
+                <span>Hybrid FastAPI Gateway</span>
+                <span>Deskflow (libei)</span>
+                <span>PipeWire &amp; Snapcast</span>
+                <span>Python &amp; systemd</span>
+              </div>
+            </div>
+            <div class="project-footer">
+              <a href="https://github.com/marcos-data-engineer/homelab-ai-cluster" target="_blank" rel="noopener noreferrer" class="project-link">
+                <i class="fa fa-github" aria-hidden="true"></i> Ver Repositório
+              </a>
+            </div>
+          </article>
+
+          <article class="project-card featured" aria-labelledby="project-n8n-title">
+            <div class="project-thumb">
+              <img src="../images/project-n8n.svg"
+                   alt="Diagrama de arquitetura do projeto n8n Workflows com Docker e llama.cpp local"
+                   width="800"
+                   height="420"
+                   loading="lazy">
+            </div>
+            <div class="project-card-header">
+              <span class="project-category"><i class="fa fa-cogs" aria-hidden="true"></i> IA &amp; Automação</span>
+              <span class="project-status">Destaque</span>
+            </div>
+            <div class="project-body">
+              <h3 id="project-n8n-title">n8n Workflows: Enterprise Data &amp; AI Automation</h3>
+              <p>
+                Hub de automações corporativas inteligentes com <strong>n8n Self-Hosted</strong> e Docker. Conecta serviços e APIs, otimiza processos manuais e integra agentes de IA locais via <strong><code>llama.cpp</code></strong> para análise e geração de dados com custo operacional zero de API e privacidade total (LGPD).
+              </p>
+              <div class="project-tags" aria-label="Tecnologias utilizadas">
+                <span>n8n Self-Hosted</span>
+                <span>Docker</span>
+                <span>llama.cpp (Local LLM)</span>
+                <span>Python</span>
+                <span>Fedora Linux</span>
+              </div>
+            </div>
+            <div class="project-footer">
+              <a href="https://github.com/marcos-data-engineer/n8n-workflows" target="_blank" rel="noopener noreferrer" class="project-link">
+                <i class="fa fa-github" aria-hidden="true"></i> Ver Repositório
+              </a>
+            </div>
+          </article>
+
+          <article class="project-card" aria-labelledby="project-pentaho-title">
+            <div class="project-thumb">
+              <img src="../images/project-oracle-sql.svg"
+                   alt="Arquitetura conteinerizada do Pentaho Business Analytics Server 9.0 CE"
+                   width="800"
+                   height="420"
+                   loading="lazy">
+            </div>
+            <div class="project-card-header">
+              <span class="project-category"><i class="fa fa-database" aria-hidden="true"></i> Engenharia de Dados &amp; SQL</span>
+            </div>
+            <div class="project-body">
+              <h3 id="project-pentaho-title">pentaho-server-docker: Pentaho 9.0 CE Conteinerizado</h3>
+              <p>
+                Implantação Docker pronta para produção do <strong>Pentaho Server 9.0 CE</strong> em OpenJDK 8 com drivers JDBC Oracle/PostgreSQL, volumes persistentes e execução não-root.
+              </p>
+              <div class="project-tags" aria-label="Tecnologias utilizadas">
+                <span>Pentaho PDI</span>
+                <span>Docker</span>
+                <span>Oracle / PostgreSQL</span>
+                <span>ETL &amp; BI</span>
+              </div>
+            </div>
+            <div class="project-footer">
+              <a href="https://github.com/marcos-data-engineer/pentaho-server-docker" target="_blank" rel="noopener noreferrer" class="project-link">
+                <i class="fa fa-github" aria-hidden="true"></i> Ver Repositório
+              </a>
+            </div>
+          </article>
+
+          <article class="project-card" aria-labelledby="project-n8n-prompts-title">
+            <div class="project-thumb">
+              <img src="../images/project-ai-data.svg"
+                   alt="Workflow n8n orientado a prompts estruturados para triagem de chamados"
+                   width="800"
+                   height="420"
+                   loading="lazy">
+            </div>
+            <div class="project-card-header">
+              <span class="project-category"><i class="fa fa-cogs" aria-hidden="true"></i> IA &amp; Automação</span>
+            </div>
+            <div class="project-body">
+              <h3 id="project-n8n-prompts-title">desafio-n8n-prompts: Triagem com Prompts no n8n</h3>
+              <p>
+                Blueprint de workflow <strong>n8n</strong> orientado a prompts estruturados para triagem automatizada de chamados de suporte, extraindo contexto, urgência e tags de categoria.
+              </p>
+              <div class="project-tags" aria-label="Tecnologias utilizadas">
+                <span>n8n</span>
+                <span>Prompt Engineering</span>
+                <span>Workflow Automation</span>
+                <span>JSON</span>
+              </div>
+            </div>
+            <div class="project-footer">
+              <a href="https://github.com/marcos-data-engineer/desafio-n8n-prompts" target="_blank" rel="noopener noreferrer" class="project-link">
+                <i class="fa fa-github" aria-hidden="true"></i> Ver Repositório
+              </a>
+            </div>
+          </article>
+
           <article class="project-card" aria-labelledby="project-oracle-sql-title">
             <div class="project-thumb">
               <img src="../images/project-oracle-sql.svg"
@@ -653,7 +855,6 @@
             </div>
           </article>
 
-          <!-- 9. rpa-n8n-python -->
           <article class="project-card" aria-labelledby="project-rpa-title">
             <div class="project-thumb">
               <img src="../images/project-n8n.svg"
@@ -684,224 +885,6 @@
               </a>
             </div>
           </article>
-
-          <!-- 10. desafio-n8n-prompts -->
-          <article class="project-card" aria-labelledby="project-n8n-prompts-title">
-            <div class="project-thumb">
-              <img src="../images/project-ai-data.svg"
-                   alt="Workflow n8n orientado a prompts estruturados para triagem de chamados"
-                   width="800"
-                   height="420"
-                   loading="lazy">
-            </div>
-            <div class="project-card-header">
-              <span class="project-category"><i class="fa fa-cogs" aria-hidden="true"></i> IA &amp; Automação</span>
-            </div>
-            <div class="project-body">
-              <h3 id="project-n8n-prompts-title">desafio-n8n-prompts: Triagem com Prompts no n8n</h3>
-              <p>
-                Blueprint de workflow <strong>n8n</strong> orientado a prompts estruturados para triagem automatizada de chamados de suporte, extraindo contexto, urgência e tags de categoria.
-              </p>
-              <div class="project-tags" aria-label="Tecnologias utilizadas">
-                <span>n8n</span>
-                <span>Prompt Engineering</span>
-                <span>Workflow Automation</span>
-                <span>JSON</span>
-              </div>
-            </div>
-            <div class="project-footer">
-              <a href="https://github.com/marcos-data-engineer/desafio-n8n-prompts" target="_blank" rel="noopener noreferrer" class="project-link">
-                <i class="fa fa-github" aria-hidden="true"></i> Ver Repositório
-              </a>
-            </div>
-          </article>
-
-          <!-- 11. pentaho-server-docker -->
-          <article class="project-card" aria-labelledby="project-pentaho-title">
-            <div class="project-thumb">
-              <img src="../images/project-oracle-sql.svg"
-                   alt="Arquitetura conteinerizada do Pentaho Business Analytics Server 9.0 CE"
-                   width="800"
-                   height="420"
-                   loading="lazy">
-            </div>
-            <div class="project-card-header">
-              <span class="project-category"><i class="fa fa-database" aria-hidden="true"></i> Engenharia de Dados &amp; SQL</span>
-            </div>
-            <div class="project-body">
-              <h3 id="project-pentaho-title">pentaho-server-docker: Pentaho 9.0 CE Conteinerizado</h3>
-              <p>
-                Implantação Docker pronta para produção do <strong>Pentaho Server 9.0 CE</strong> em OpenJDK 8 com drivers JDBC Oracle/PostgreSQL, volumes persistentes e execução não-root.
-              </p>
-              <div class="project-tags" aria-label="Tecnologias utilizadas">
-                <span>Pentaho PDI</span>
-                <span>Docker</span>
-                <span>Oracle / PostgreSQL</span>
-                <span>ETL &amp; BI</span>
-              </div>
-            </div>
-            <div class="project-footer">
-              <a href="https://github.com/marcos-data-engineer/pentaho-server-docker" target="_blank" rel="noopener noreferrer" class="project-link">
-                <i class="fa fa-github" aria-hidden="true"></i> Ver Repositório
-              </a>
-            </div>
-          </article>
-
-          <!-- 12. enade-data-pipeline -->
-          <article class="project-card" aria-labelledby="project-enade-title">
-            <div class="project-thumb">
-              <img src="../images/project-ai-data.svg"
-                   alt="Pipeline Python de ETL e análise de microdados públicos do ENADE"
-                   width="800"
-                   height="420"
-                   loading="lazy">
-</div>
-            <div class="project-card-header">
-              <span class="project-category"><i class="fa fa-database" aria-hidden="true"></i> Engenharia de Dados &amp; SQL</span>
-            </div>
-            <div class="project-body">
-              <h3 id="project-enade-title">enade-data-pipeline: ETL &amp; Análise de Microdados Públicos</h3>
-              <p>
-                Pipeline em Python para extração, limpeza e estruturação dos microdados públicos do ENADE para análises reprodutíveis.
-              </p>
-              <div class="project-tags" aria-label="Tecnologias utilizadas">
-                <span>Python</span>
-                <span>Pandas</span>
-                <span>Data Engineering</span>
-                <span>Open Data</span>
-              </div>
-            </div>
-            <div class="project-footer">
-              <a href="https://github.com/marcos-data-engineer/enade-data-pipeline" target="_blank" rel="noopener noreferrer" class="project-link">
-                <i class="fa fa-github" aria-hidden="true"></i> Ver Repositório
-              </a>
-            </div>
-          </article>
-
-          <!-- 14. Malware Security Lab -->
-          <article class="project-card" aria-labelledby="project-malware-title">
-            <div class="project-thumb">
-              <img src="../images/project-ai-data.svg"
-                   alt="Relatório de análise de segurança de malware usando ambientes isolados"
-                   width="800"
-                   height="420"
-                   loading="lazy">
-            </div>
-            <div class="project-card-header">
-              <span class="project-category"><i class="fa fa-shield" aria-hidden="true"></i> Cibersegurança &amp; Análise</span>
-            </div>
-            <div class="project-body">
-              <h3 id="project-malware-title">Laboratório de Segurança: Relatório de Análise de Malware</h3>
-              <p>
-                Relatório de execução laboratorial detalhando a análise forense de malware simulado em ambientes isolados. Inclui metodologia, identificação de comportamento e estratégias de mitigação para resposta a incidentes.
-              </p>
-              <div class="project-tags" aria-label="Tecnologias utilizadas">
-                <span>Cibersegurança</span>
-                <span>Resposta a Incidentes</span>
-                <span>Análise de Malware</span>
-                <span>Ambientes Isolados</span>
-              </div>
-            </div>
-            <div class="project-footer">
-              <a href="https://github.com/marcos-data-engineer/projeto-dio-seguranca-analise-malware" target="_blank" rel="noopener noreferrer" class="project-link">
-                <i class="fa fa-github" aria-hidden="true"></i> Ver Repositório
-              </a>
-            </div>
-          </article>
-
-          <!-- 14. DIO Agent: Mentor de Cibersegurança & AppSec -->
-          <article class="project-card" aria-labelledby="project-appsec-mentor-title">
-            <div class="project-thumb">
-              <img src="../images/project-ai-agents.svg"
-                   alt="DIO Agent Mentor de Cibersegurança e AppSec com tríade CIA e MITRE ATT&amp;CK"
-                   width="800"
-                   height="420"
-                   loading="lazy">
-            </div>
-            <div class="project-card-header">
-              <span class="project-category"><i class="fa fa-shield" aria-hidden="true"></i> Cibersegurança &amp; IA</span>
-            </div>
-            <div class="project-body">
-              <h3 id="project-appsec-mentor-title">dio-agent-security-mentor: Mentor de IA em Cibersegurança &amp; AppSec</h3>
-              <p>
-                Mentor defensivo de IA (<strong>GuardAI</strong>) voltado para Shift-Left / DevSecOps, com análise estruturada de risco baseada na <strong>tríade CIA</strong>, classificação CWE e remediação conectada ao <strong>MITRE ATT&amp;CK</strong>.
-              </p>
-              <div class="project-tags" aria-label="Tecnologias utilizadas">
-                <span>AppSec</span>
-                <span>MITRE ATT&amp;CK</span>
-                <span>Agentes de IA</span>
-                <span>DevSecOps</span>
-              </div>
-            </div>
-            <div class="project-footer">
-              <a href="https://github.com/marcos-data-engineer/dio-agent-security-mentor" target="_blank" rel="noopener noreferrer" class="project-link">
-                <i class="fa fa-github" aria-hidden="true"></i> Ver Repositório
-              </a>
-            </div>
-          </article>
-
-          <!-- 15. Laboratório de Segurança Brute Force com Medusa -->
-          <article class="project-card" aria-labelledby="project-medusa-lab-title">
-            <div class="project-thumb">
-              <img src="../images/linux_sysadmin.png"
-                   alt="Laboratório isolado com Kali Linux e Medusa para auditoria de autenticação"
-                   width="800"
-                   height="420"
-                   loading="lazy">
-            </div>
-            <div class="project-card-header">
-              <span class="project-category"><i class="fa fa-shield" aria-hidden="true"></i> Cibersegurança &amp; Linux</span>
-            </div>
-            <div class="project-body">
-              <h3 id="project-medusa-lab-title">desafio-dio-medusa-brute-force: Laboratório de Auditoria de Autenticação</h3>
-              <p>
-                Laboratório virtual isolado em rede Host-Only (<strong>Kali Linux</strong> + Metasploitable 2 / DVWA) com enumeração via Nmap, testes de autenticação com <strong>Medusa</strong> em FTP, HTTP e SMB e controles defensivos de mitigação.
-              </p>
-              <div class="project-tags" aria-label="Tecnologias utilizadas">
-                <span>Kali Linux</span>
-                <span>Medusa</span>
-                <span>Nmap</span>
-                <span>Segurança de Redes</span>
-              </div>
-            </div>
-            <div class="project-footer">
-              <a href="https://github.com/marcos-data-engineer/desafio-dio-medusa-brute-force" target="_blank" rel="noopener noreferrer" class="project-link">
-                <i class="fa fa-github" aria-hidden="true"></i> Ver Repositório
-              </a>
-            </div>
-          </article>
-
-          <!-- 16. Prompts Estruturados para Amazon GuardDuty -->
-          <article class="project-card" aria-labelledby="project-guardduty-title">
-            <div class="project-thumb">
-              <img src="../images/project-ai-data.svg"
-                   alt="Framework de prompts estruturados para investigação no Amazon GuardDuty"
-                   width="800"
-                   height="420"
-                   loading="lazy">
-            </div>
-            <div class="project-card-header">
-              <span class="project-category"><i class="fa fa-shield" aria-hidden="true"></i> Segurança Cloud &amp; IA</span>
-            </div>
-            <div class="project-body">
-              <h3 id="project-guardduty-title">desafio-guardduty-prompts: Investigação no Amazon GuardDuty</h3>
-              <p>
-                Framework estruturado de engenharia de prompts (do alerta à resposta) para acelerar a triagem, análise de causa raiz e resposta a incidentes em achados de segurança do <strong>Amazon GuardDuty</strong>.
-              </p>
-              <div class="project-tags" aria-label="Tecnologias utilizadas">
-                <span>AWS GuardDuty</span>
-                <span>Engenharia de Prompts</span>
-                <span>SOC</span>
-                <span>Resposta a Incidentes</span>
-              </div>
-            </div>
-            <div class="project-footer">
-              <a href="https://github.com/marcos-data-engineer/desafio-guardduty-prompts" target="_blank" rel="noopener noreferrer" class="project-link">
-                <i class="fa fa-github" aria-hidden="true"></i> Ver Repositório
-              </a>
-            </div>
-          </article>
-
         </div>
 
         <div class="projects-more">
