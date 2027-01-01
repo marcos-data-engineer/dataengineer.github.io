@@ -1331,3 +1331,6 @@ section[tabindex="-1"]:focus,
 
 .project-thumb { overflow: hidden; }
 .project-thumb img { width: 100%; height: 100%; object-fit: cover; display: block; }
+.project-card.is-hidden { display: none; }
+.projects-more-wrap { display: flex; justify-content: center; margin-top: 2.8rem; }
+.projects-more-btn { min-width: 240px; }
