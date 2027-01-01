@@ -60,8 +60,8 @@
     const projectsGrid = document.querySelector('#projects .projects-grid');
     if (projectsGrid) {
         const cards = Array.from(projectsGrid.querySelectorAll('.project-card'));
-        const INITIAL = 6;
-        const STEP = 6;
+        const INITIAL = 8;
+        const STEP = 4;
         if (cards.length > INITIAL) {
             const lang = (document.documentElement.lang || 'pt').slice(0, 2).toLowerCase();
             const labels = {
