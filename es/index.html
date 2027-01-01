@@ -393,6 +393,38 @@
         </div>
 
         <div class="projects-grid">
+          <article class="project-card featured" aria-labelledby="project-fraud-title">
+            <div class="project-thumb">
+              <img src="../images/project-fraud.jpg"
+                   alt="Pipeline de detección de fraude en tarjetas de crédito con XGBoost, SMOTE y SHAP"
+                   width="800"
+                   height="420"
+                   loading="lazy">
+            </div>
+            <div class="project-card-header">
+              <span class="project-category"><i class="fa fa-shield" aria-hidden="true"></i> Machine Learning y Datos</span>
+              <span class="project-status">Nuevo</span>
+            </div>
+            <div class="project-body">
+              <h3 id="project-fraud-title">Detección de Fraude en Tarjetas de Crédito</h3>
+              <p>
+                Pipeline completo de clasificación en un conjunto de datos muy desbalanceado (0,17% de fraudes), comparando Regresión Logística, Random Forest y XGBoost con foco en recall, precisión, F1 y PR-AUC. Incluye remuestreo (undersampling y SMOTE), ajuste de umbral con GridSearchCV y explicabilidad con SHAP.
+              </p>
+              <div class="project-tags" aria-label="Tecnologías utilizadas">
+                <span>Python</span>
+                <span>Scikit-Learn</span>
+                <span>XGBoost</span>
+                <span>SMOTE</span>
+                <span>SHAP</span>
+              </div>
+            </div>
+            <div class="project-footer">
+              <a href="https://github.com/marcos-data-engineer/transaction-anomaly-detection" target="_blank" rel="noopener noreferrer" class="project-link">
+                <i class="fa fa-github" aria-hidden="true"></i> Ver Repositorio
+              </a>
+            </div>
+          </article>
+
           <article class="project-card" aria-labelledby="project-appsec-mentor-title">
             <div class="project-thumb">
               <img src="../images/project-ai-agents.svg"
@@ -418,66 +450,6 @@
             </div>
             <div class="project-footer">
               <a href="https://github.com/marcos-data-engineer/dio-agent-security-mentor" target="_blank" rel="noopener noreferrer" class="project-link">
-                <i class="fa fa-github" aria-hidden="true"></i> Ver Repositorio
-              </a>
-            </div>
-          </article>
-
-          <article class="project-card" aria-labelledby="project-malware-title">
-            <div class="project-thumb">
-              <img src="../images/project-ai-data.svg"
-                   alt="Malware security analysis laboratory report using isolated environments"
-                   width="800"
-                   height="420"
-                   loading="lazy">
-            </div>
-            <div class="project-card-header">
-              <span class="project-category"><i class="fa fa-shield" aria-hidden="true"></i> Cybersecurity & Analysis</span>
-            </div>
-            <div class="project-body">
-              <h3 id="project-malware-title">Security Lab: Malware Analysis Report</h3>
-              <p>
-                Laboratory execution report detailing forensic analysis of simulated malware in isolated environments.
-              </p>
-              <div class="project-tags" aria-label="Technologies used">
-                <span>Cybersecurity</span>
-                <span>Incident Response</span>
-                <span>Malware Analysis</span>
-                <span>Isolated Environments</span>
-              </div>
-            </div>
-            <div class="project-footer">
-              <a href="https://github.com/marcos-data-engineer/projeto-dio-seguranca-analise-malware" target="_blank" rel="noopener noreferrer" class="project-link">
-                <i class="fa fa-github" aria-hidden="true"></i> View Repository
-              </a>
-            </div>
-          </article>
-
-          <article class="project-card" aria-labelledby="project-medusa-lab-title">
-            <div class="project-thumb">
-              <img src="../images/linux_sysadmin.png"
-                   alt="Laboratorio aislado con Kali Linux y Medusa para auditoría de autenticación"
-                   width="800"
-                   height="420"
-                   loading="lazy">
-            </div>
-            <div class="project-card-header">
-              <span class="project-category"><i class="fa fa-shield" aria-hidden="true"></i> Ciberseguridad &amp; Linux</span>
-            </div>
-            <div class="project-body">
-              <h3 id="project-medusa-lab-title">desafio-dio-medusa-brute-force: Laboratorio de Seguridad de Autenticación</h3>
-              <p>
-                Laboratorio virtual aislado en red Host-Only (<strong>Kali Linux</strong> + Metasploitable 2 / DVWA) con enumeración Nmap, auditoría de autenticación con <strong>Medusa</strong> en FTP, HTTP y SMB, y controles de mitigación defensiva.
-              </p>
-              <div class="project-tags" aria-label="Tecnologías utilizadas">
-                <span>Kali Linux</span>
-                <span>Medusa</span>
-                <span>Nmap</span>
-                <span>Seguridad de Redes</span>
-              </div>
-            </div>
-            <div class="project-footer">
-              <a href="https://github.com/marcos-data-engineer/desafio-dio-medusa-brute-force" target="_blank" rel="noopener noreferrer" class="project-link">
                 <i class="fa fa-github" aria-hidden="true"></i> Ver Repositorio
               </a>
             </div>
@@ -513,6 +485,39 @@
             </div>
           </article>
 
+          <article class="project-card featured" aria-labelledby="project-homelab-title">
+            <div class="project-thumb">
+              <img src="../images/project-homelab-cluster.svg"
+                   alt="Arquitectura del clúster distribuido de Homelab con nodos Master Workstation y Satellite Notebook"
+                   width="800"
+                   height="420"
+                   loading="lazy">
+            </div>
+            <div class="project-card-header">
+              <span class="project-category"><i class="fa fa-cubes" aria-hidden="true"></i> IA Privada &amp; Clúster Linux</span>
+              <span class="project-status">Destacado</span>
+            </div>
+            <div class="project-body">
+              <h3 id="project-homelab-title">Homelab AI Cluster: Infraestructura Distribuida On-Premise</h3>
+              <p>
+                Arquitectura distribuida multinodo para inferencia de <strong>IA Privada (<code>llama.cpp</code>)</strong>, descargando tareas de RAG de 2 etapas y embeddings (<code>bge-m3</code>) en nodo satélite. Cuenta con KVM inalámbrico en <strong>GNOME Wayland (Deskflow)</strong> con autoaprobación de portal vía <code>Atspi</code> y transmisión de audio sin pérdidas multihabitación (PipeWire + Snapcast).
+              </p>
+              <div class="project-tags" aria-label="Tecnologías utilizadas">
+                <span>Fedora Linux (Wayland)</span>
+                <span>llama.cpp Cluster (GPU)</span>
+                <span>Hybrid FastAPI Gateway</span>
+                <span>Deskflow (libei)</span>
+                <span>PipeWire &amp; Snapcast</span>
+                <span>Python &amp; systemd</span>
+              </div>
+            </div>
+            <div class="project-footer">
+              <a href="https://github.com/marcos-data-engineer/homelab-ai-cluster" target="_blank" rel="noopener noreferrer" class="project-link">
+                <i class="fa fa-github" aria-hidden="true"></i> Ver Repositorio
+              </a>
+            </div>
+          </article>
+
           <article class="project-card" aria-labelledby="project-blog-title">
             <div class="project-thumb">
               <img src="../images/blog.jpg"
@@ -542,98 +547,6 @@
               </a>
               <a href="https://github.com/marcos-data-engineer/blog" target="_blank" rel="noopener noreferrer" class="project-link">
                 <i class="fa fa-github" aria-hidden="true"></i> Código Fuente
-              </a>
-            </div>
-          </article>
-
-          <article class="project-card" aria-labelledby="project-enade-title">
-            <div class="project-thumb">
-              <img src="../images/project-ai-data.svg"
-                   alt="Pipeline en Python de ETL y análisis de microdatos públicos de ENADE"
-                   width="800"
-                   height="420"
-                   loading="lazy">
-</div>
-            <div class="project-card-header">
-              <span class="project-category"><i class="fa fa-database" aria-hidden="true"></i> Ingeniería de Datos &amp; SQL</span>
-            </div>
-            <div class="project-body">
-              <h3 id="project-enade-title">enade-data-pipeline: ETL &amp; Análisis de Microdatos Públicos</h3>
-              <p>
-                Pipeline en Python para la extracción, limpieza y estructuración de los microdatos públicos de ENADE para análisis reproducibles.
-              </p>
-              <div class="project-tags" aria-label="Tecnologías utilizadas">
-                <span>Python</span>
-                <span>Pandas</span>
-                <span>Data Engineering</span>
-                <span>Open Data</span>
-              </div>
-            </div>
-            <div class="project-footer">
-              <a href="https://github.com/marcos-data-engineer/enade-data-pipeline" target="_blank" rel="noopener noreferrer" class="project-link">
-                <i class="fa fa-github" aria-hidden="true"></i> Ver Repositorio
-              </a>
-            </div>
-          </article>
-
-          <article class="project-card" aria-labelledby="project-sysadmin-title">
-            <div class="project-thumb">
-              <img src="../images/linux_sysadmin.png"
-                   alt="Estación de trabajo Linux ejecutando scripts de monitoreo y automatización N2/N3"
-                   width="800"
-                   height="420"
-                   loading="lazy">
-            </div>
-            <div class="project-card-header">
-              <span class="project-category"><i class="fa fa-server" aria-hidden="true"></i> Soporte N2/N3 &amp; Observabilidad</span>
-            </div>
-            <div class="project-body">
-              <h3 id="project-sysadmin-title">sysadmin-linux-scripts: Automatización &amp; Diagnóstico N2/N3</h3>
-              <p>
-                Automatización para la administración de servidores Linux y soporte N2/N3. Garantiza alta disponibilidad mediante el monitoreo de recursos, autorrecuperación de servicios críticos, rutinas de respaldo y diagnóstico de red ágil para la resolución rápida de incidentes.
-              </p>
-              <div class="project-tags" aria-label="Tecnologías utilizadas">
-                <span>Shell / Bash</span>
-                <span>Debian / Ubuntu / CentOS</span>
-                <span>Monitoreo</span>
-                <span>Redes &amp; ICMP</span>
-                <span>Soporte N2/N3</span>
-              </div>
-            </div>
-            <div class="project-footer">
-              <a href="https://github.com/marcos-data-engineer/sysadmin-linux-scripts" target="_blank" rel="noopener noreferrer" class="project-link">
-                <i class="fa fa-github" aria-hidden="true"></i> Ver Repositorio
-              </a>
-            </div>
-          </article>
-
-          <article class="project-card" aria-labelledby="project-co2-title">
-            <div class="project-thumb">
-              <img src="../images/project-co2.svg"
-                   alt="Panel comparativo multimodal de huella de carbono de la aplicación EcoTrack en Vue.js 3"
-                   width="800"
-                   height="420"
-                   loading="lazy">
-            </div>
-            <div class="project-card-header">
-              <span class="project-category"><i class="fa fa-line-chart" aria-hidden="true"></i> Aplicación Web &amp; Integración de APIs</span>
-            </div>
-            <div class="project-body">
-              <h3 id="project-co2-title">EcoTrack (CO2-Calculator): Análisis Ambiental en Tiempo Real</h3>
-              <p>
-                Aplicación interactiva enfocada en la sostenibilidad y la toma de decisiones basada en datos. Calcula y compara el impacto ambiental y las emisiones de carbono en rutas viales en tiempo real, integrando mapas abiertos para promover la logística sostenible y la conciencia ecológica.
-              </p>
-              <div class="project-tags" aria-label="Tecnologías utilizadas">
-                <span>Vue.js 3</span>
-                <span>Vite</span>
-                <span>REST APIs</span>
-                <span>OSRM / OpenStreetMap</span>
-                <span>JavaScript</span>
-              </div>
-            </div>
-            <div class="project-footer">
-              <a href="https://github.com/marcos-data-engineer/CO2-Calculator" target="_blank" rel="noopener noreferrer" class="project-link">
-                <i class="fa fa-github" aria-hidden="true"></i> Ver Repositorio
               </a>
             </div>
           </article>
@@ -702,66 +615,183 @@
             </div>
           </article>
 
-          <article class="project-card featured" aria-labelledby="project-homelab-title">
+          <article class="project-card" aria-labelledby="project-malware-title">
             <div class="project-thumb">
-              <img src="../images/project-homelab-cluster.svg"
-                   alt="Arquitectura del clúster distribuido de Homelab con nodos Master Workstation y Satellite Notebook"
+              <img src="../images/project-ai-data.svg"
+                   alt="Malware security analysis laboratory report using isolated environments"
                    width="800"
                    height="420"
                    loading="lazy">
             </div>
             <div class="project-card-header">
-              <span class="project-category"><i class="fa fa-cubes" aria-hidden="true"></i> IA Privada &amp; Clúster Linux</span>
-              <span class="project-status">Destacado</span>
+              <span class="project-category"><i class="fa fa-shield" aria-hidden="true"></i> Cybersecurity & Analysis</span>
             </div>
             <div class="project-body">
-              <h3 id="project-homelab-title">Homelab AI Cluster: Infraestructura Distribuida On-Premise</h3>
+              <h3 id="project-malware-title">Security Lab: Malware Analysis Report</h3>
               <p>
-                Arquitectura distribuida multinodo para inferencia de <strong>IA Privada (<code>llama.cpp</code>)</strong>, descargando tareas de RAG de 2 etapas y embeddings (<code>bge-m3</code>) en nodo satélite. Cuenta con KVM inalámbrico en <strong>GNOME Wayland (Deskflow)</strong> con autoaprobación de portal vía <code>Atspi</code> y transmisión de audio sin pérdidas multihabitación (PipeWire + Snapcast).
+                Laboratory execution report detailing forensic analysis of simulated malware in isolated environments.
               </p>
-              <div class="project-tags" aria-label="Tecnologías utilizadas">
-                <span>Fedora Linux (Wayland)</span>
-                <span>llama.cpp Cluster (GPU)</span>
-                <span>Hybrid FastAPI Gateway</span>
-                <span>Deskflow (libei)</span>
-                <span>PipeWire &amp; Snapcast</span>
-                <span>Python &amp; systemd</span>
+              <div class="project-tags" aria-label="Technologies used">
+                <span>Cybersecurity</span>
+                <span>Incident Response</span>
+                <span>Malware Analysis</span>
+                <span>Isolated Environments</span>
               </div>
             </div>
             <div class="project-footer">
-              <a href="https://github.com/marcos-data-engineer/homelab-ai-cluster" target="_blank" rel="noopener noreferrer" class="project-link">
+              <a href="https://github.com/marcos-data-engineer/projeto-dio-seguranca-analise-malware" target="_blank" rel="noopener noreferrer" class="project-link">
+                <i class="fa fa-github" aria-hidden="true"></i> View Repository
+              </a>
+            </div>
+          </article>
+
+          <article class="project-card" aria-labelledby="project-medusa-lab-title">
+            <div class="project-thumb">
+              <img src="../images/linux_sysadmin.png"
+                   alt="Laboratorio aislado con Kali Linux y Medusa para auditoría de autenticación"
+                   width="800"
+                   height="420"
+                   loading="lazy">
+            </div>
+            <div class="project-card-header">
+              <span class="project-category"><i class="fa fa-shield" aria-hidden="true"></i> Ciberseguridad &amp; Linux</span>
+            </div>
+            <div class="project-body">
+              <h3 id="project-medusa-lab-title">desafio-dio-medusa-brute-force: Laboratorio de Seguridad de Autenticación</h3>
+              <p>
+                Laboratorio virtual aislado en red Host-Only (<strong>Kali Linux</strong> + Metasploitable 2 / DVWA) con enumeración Nmap, auditoría de autenticación con <strong>Medusa</strong> en FTP, HTTP y SMB, y controles de mitigación defensiva.
+              </p>
+              <div class="project-tags" aria-label="Tecnologías utilizadas">
+                <span>Kali Linux</span>
+                <span>Medusa</span>
+                <span>Nmap</span>
+                <span>Seguridad de Redes</span>
+              </div>
+            </div>
+            <div class="project-footer">
+              <a href="https://github.com/marcos-data-engineer/desafio-dio-medusa-brute-force" target="_blank" rel="noopener noreferrer" class="project-link">
                 <i class="fa fa-github" aria-hidden="true"></i> Ver Repositorio
               </a>
             </div>
           </article>
 
-          <article class="project-card featured" aria-labelledby="project-fraud-title">
+          <article class="project-card" aria-labelledby="project-sysadmin-title">
             <div class="project-thumb">
-              <img src="../images/project-fraud.svg"
-                   alt="Pipeline de detección de fraude en tarjetas de crédito con XGBoost, SMOTE y SHAP"
+              <img src="../images/linux_sysadmin.png"
+                   alt="Estación de trabajo Linux ejecutando scripts de monitoreo y automatización N2/N3"
                    width="800"
                    height="420"
                    loading="lazy">
             </div>
             <div class="project-card-header">
-              <span class="project-category"><i class="fa fa-shield" aria-hidden="true"></i> Machine Learning y Datos</span>
-              <span class="project-status">Nuevo</span>
+              <span class="project-category"><i class="fa fa-server" aria-hidden="true"></i> Soporte N2/N3 &amp; Observabilidad</span>
             </div>
             <div class="project-body">
-              <h3 id="project-fraud-title">Detección de Fraude en Tarjetas de Crédito</h3>
+              <h3 id="project-sysadmin-title">sysadmin-linux-scripts: Automatización &amp; Diagnóstico N2/N3</h3>
               <p>
-                Pipeline completo de clasificación en un conjunto de datos muy desbalanceado (0,17% de fraudes), comparando Regresión Logística, Random Forest y XGBoost con foco en recall, precisión, F1 y PR-AUC. Incluye remuestreo (undersampling y SMOTE), ajuste de umbral con GridSearchCV y explicabilidad con SHAP.
+                Automatización para la administración de servidores Linux y soporte N2/N3. Garantiza alta disponibilidad mediante el monitoreo de recursos, autorrecuperación de servicios críticos, rutinas de respaldo y diagnóstico de red ágil para la resolución rápida de incidentes.
               </p>
               <div class="project-tags" aria-label="Tecnologías utilizadas">
-                <span>Python</span>
-                <span>Scikit-Learn</span>
-                <span>XGBoost</span>
-                <span>SMOTE</span>
-                <span>SHAP</span>
+                <span>Shell / Bash</span>
+                <span>Debian / Ubuntu / CentOS</span>
+                <span>Monitoreo</span>
+                <span>Redes &amp; ICMP</span>
+                <span>Soporte N2/N3</span>
               </div>
             </div>
             <div class="project-footer">
-              <a href="https://github.com/marcos-data-engineer/transaction-anomaly-detection" target="_blank" rel="noopener noreferrer" class="project-link">
+              <a href="https://github.com/marcos-data-engineer/sysadmin-linux-scripts" target="_blank" rel="noopener noreferrer" class="project-link">
+                <i class="fa fa-github" aria-hidden="true"></i> Ver Repositorio
+              </a>
+            </div>
+          </article>
+
+          <article class="project-card" aria-labelledby="project-rpa-title">
+            <div class="project-thumb">
+              <img src="../images/project-n8n.svg"
+                   alt="Arquitectura RPA de cotizaciones diarias con orquestación n8n y worker Python FastAPI"
+                   width="800"
+                   height="420"
+                   loading="lazy">
+            </div>
+            <div class="project-card-header">
+              <span class="project-category"><i class="fa fa-cogs" aria-hidden="true"></i> IA &amp; Automatización</span>
+            </div>
+            <div class="project-body">
+              <h3 id="project-rpa-title">rpa-n8n-python: Pipeline RPA de Cotizaciones Diarias</h3>
+              <p>
+                Pipeline RPA B2B de extremo a extremo donde <strong>n8n</strong> orquesta programaciones, resúmenes en Telegram y alertas de error, mientras un worker en contenedor de <strong>Python (FastAPI)</strong> recopila cotizaciones y genera informes <code>.xlsx</code>.
+              </p>
+              <div class="project-tags" aria-label="Tecnologías utilizadas">
+                <span>n8n</span>
+                <span>Python</span>
+                <span>FastAPI</span>
+                <span>Docker Compose</span>
+                <span>RPA</span>
+              </div>
+            </div>
+            <div class="project-footer">
+              <a href="https://github.com/marcos-data-engineer/rpa-n8n-python" target="_blank" rel="noopener noreferrer" class="project-link">
+                <i class="fa fa-github" aria-hidden="true"></i> Ver Repositorio
+              </a>
+            </div>
+          </article>
+
+          <article class="project-card" aria-labelledby="project-n8n-prompts-title">
+            <div class="project-thumb">
+              <img src="../images/project-ai-data.svg"
+                   alt="Workflow n8n orientado a prompts estructurados para triaje de tickets"
+                   width="800"
+                   height="420"
+                   loading="lazy">
+            </div>
+            <div class="project-card-header">
+              <span class="project-category"><i class="fa fa-cogs" aria-hidden="true"></i> IA &amp; Automatización</span>
+            </div>
+            <div class="project-body">
+              <h3 id="project-n8n-prompts-title">desafio-n8n-prompts: Triaje con Prompts en n8n</h3>
+              <p>
+                Blueprint de workflow de <strong>n8n</strong> orientado a prompts estructurados para la clasificación automatizada de tickets de soporte, extrayendo contexto, urgencia y etiquetas de categoría.
+              </p>
+              <div class="project-tags" aria-label="Tecnologías utilizadas">
+                <span>n8n</span>
+                <span>Prompt Engineering</span>
+                <span>Workflow Automation</span>
+                <span>JSON</span>
+              </div>
+            </div>
+            <div class="project-footer">
+              <a href="https://github.com/marcos-data-engineer/desafio-n8n-prompts" target="_blank" rel="noopener noreferrer" class="project-link">
+                <i class="fa fa-github" aria-hidden="true"></i> Ver Repositorio
+              </a>
+            </div>
+          </article>
+
+          <article class="project-card" aria-labelledby="project-pentaho-title">
+            <div class="project-thumb">
+              <img src="../images/project-oracle-sql.svg"
+                   alt="Arquitectura en contenedor de Pentaho Business Analytics Server 9.0 CE"
+                   width="800"
+                   height="420"
+                   loading="lazy">
+            </div>
+            <div class="project-card-header">
+              <span class="project-category"><i class="fa fa-database" aria-hidden="true"></i> Ingeniería de Datos &amp; SQL</span>
+            </div>
+            <div class="project-body">
+              <h3 id="project-pentaho-title">pentaho-server-docker: Pentaho 9.0 CE en Contenedor</h3>
+              <p>
+                Despliegue en Docker listo para producción de <strong>Pentaho Server 9.0 CE</strong> en OpenJDK 8 con controladores JDBC de Oracle/PostgreSQL, volúmenes persistentes y ejecución sin privilegios de root.
+              </p>
+              <div class="project-tags" aria-label="Tecnologías utilizadas">
+                <span>Pentaho PDI</span>
+                <span>Docker</span>
+                <span>Oracle / PostgreSQL</span>
+                <span>ETL &amp; BI</span>
+              </div>
+            </div>
+            <div class="project-footer">
+              <a href="https://github.com/marcos-data-engineer/pentaho-server-docker" target="_blank" rel="noopener noreferrer" class="project-link">
                 <i class="fa fa-github" aria-hidden="true"></i> Ver Repositorio
               </a>
             </div>
@@ -799,66 +829,6 @@
             </div>
           </article>
 
-          <article class="project-card" aria-labelledby="project-pentaho-title">
-            <div class="project-thumb">
-              <img src="../images/project-oracle-sql.svg"
-                   alt="Arquitectura en contenedor de Pentaho Business Analytics Server 9.0 CE"
-                   width="800"
-                   height="420"
-                   loading="lazy">
-            </div>
-            <div class="project-card-header">
-              <span class="project-category"><i class="fa fa-database" aria-hidden="true"></i> Ingeniería de Datos &amp; SQL</span>
-            </div>
-            <div class="project-body">
-              <h3 id="project-pentaho-title">pentaho-server-docker: Pentaho 9.0 CE en Contenedor</h3>
-              <p>
-                Despliegue en Docker listo para producción de <strong>Pentaho Server 9.0 CE</strong> en OpenJDK 8 con controladores JDBC de Oracle/PostgreSQL, volúmenes persistentes y ejecución sin privilegios de root.
-              </p>
-              <div class="project-tags" aria-label="Tecnologías utilizadas">
-                <span>Pentaho PDI</span>
-                <span>Docker</span>
-                <span>Oracle / PostgreSQL</span>
-                <span>ETL &amp; BI</span>
-              </div>
-            </div>
-            <div class="project-footer">
-              <a href="https://github.com/marcos-data-engineer/pentaho-server-docker" target="_blank" rel="noopener noreferrer" class="project-link">
-                <i class="fa fa-github" aria-hidden="true"></i> Ver Repositorio
-              </a>
-            </div>
-          </article>
-
-          <article class="project-card" aria-labelledby="project-n8n-prompts-title">
-            <div class="project-thumb">
-              <img src="../images/project-ai-data.svg"
-                   alt="Workflow n8n orientado a prompts estructurados para triaje de tickets"
-                   width="800"
-                   height="420"
-                   loading="lazy">
-            </div>
-            <div class="project-card-header">
-              <span class="project-category"><i class="fa fa-cogs" aria-hidden="true"></i> IA &amp; Automatización</span>
-            </div>
-            <div class="project-body">
-              <h3 id="project-n8n-prompts-title">desafio-n8n-prompts: Triaje con Prompts en n8n</h3>
-              <p>
-                Blueprint de workflow de <strong>n8n</strong> orientado a prompts estructurados para la clasificación automatizada de tickets de soporte, extrayendo contexto, urgencia y etiquetas de categoría.
-              </p>
-              <div class="project-tags" aria-label="Tecnologías utilizadas">
-                <span>n8n</span>
-                <span>Prompt Engineering</span>
-                <span>Workflow Automation</span>
-                <span>JSON</span>
-              </div>
-            </div>
-            <div class="project-footer">
-              <a href="https://github.com/marcos-data-engineer/desafio-n8n-prompts" target="_blank" rel="noopener noreferrer" class="project-link">
-                <i class="fa fa-github" aria-hidden="true"></i> Ver Repositorio
-              </a>
-            </div>
-          </article>
-
           <article class="project-card" aria-labelledby="project-oracle-sql-title">
             <div class="project-thumb">
               <img src="../images/project-oracle-sql.svg"
@@ -890,32 +860,62 @@
             </div>
           </article>
 
-          <article class="project-card" aria-labelledby="project-rpa-title">
+          <article class="project-card" aria-labelledby="project-co2-title">
             <div class="project-thumb">
-              <img src="../images/project-n8n.svg"
-                   alt="Arquitectura RPA de cotizaciones diarias con orquestación n8n y worker Python FastAPI"
+              <img src="../images/project-co2.svg"
+                   alt="Panel comparativo multimodal de huella de carbono de la aplicación EcoTrack en Vue.js 3"
                    width="800"
                    height="420"
                    loading="lazy">
             </div>
             <div class="project-card-header">
-              <span class="project-category"><i class="fa fa-cogs" aria-hidden="true"></i> IA &amp; Automatización</span>
+              <span class="project-category"><i class="fa fa-line-chart" aria-hidden="true"></i> Aplicación Web &amp; Integración de APIs</span>
             </div>
             <div class="project-body">
-              <h3 id="project-rpa-title">rpa-n8n-python: Pipeline RPA de Cotizaciones Diarias</h3>
+              <h3 id="project-co2-title">EcoTrack (CO2-Calculator): Análisis Ambiental en Tiempo Real</h3>
               <p>
-                Pipeline RPA B2B de extremo a extremo donde <strong>n8n</strong> orquesta programaciones, resúmenes en Telegram y alertas de error, mientras un worker en contenedor de <strong>Python (FastAPI)</strong> recopila cotizaciones y genera informes <code>.xlsx</code>.
+                Aplicación interactiva enfocada en la sostenibilidad y la toma de decisiones basada en datos. Calcula y compara el impacto ambiental y las emisiones de carbono en rutas viales en tiempo real, integrando mapas abiertos para promover la logística sostenible y la conciencia ecológica.
               </p>
               <div class="project-tags" aria-label="Tecnologías utilizadas">
-                <span>n8n</span>
-                <span>Python</span>
-                <span>FastAPI</span>
-                <span>Docker Compose</span>
-                <span>RPA</span>
+                <span>Vue.js 3</span>
+                <span>Vite</span>
+                <span>REST APIs</span>
+                <span>OSRM / OpenStreetMap</span>
+                <span>JavaScript</span>
               </div>
             </div>
             <div class="project-footer">
-              <a href="https://github.com/marcos-data-engineer/rpa-n8n-python" target="_blank" rel="noopener noreferrer" class="project-link">
+              <a href="https://github.com/marcos-data-engineer/CO2-Calculator" target="_blank" rel="noopener noreferrer" class="project-link">
+                <i class="fa fa-github" aria-hidden="true"></i> Ver Repositorio
+              </a>
+            </div>
+          </article>
+
+          <article class="project-card" aria-labelledby="project-enade-title">
+            <div class="project-thumb">
+              <img src="../images/project-ai-data.svg"
+                   alt="Pipeline en Python de ETL y análisis de microdatos públicos de ENADE"
+                   width="800"
+                   height="420"
+                   loading="lazy">
+</div>
+            <div class="project-card-header">
+              <span class="project-category"><i class="fa fa-database" aria-hidden="true"></i> Ingeniería de Datos &amp; SQL</span>
+            </div>
+            <div class="project-body">
+              <h3 id="project-enade-title">enade-data-pipeline: ETL &amp; Análisis de Microdatos Públicos</h3>
+              <p>
+                Pipeline en Python para la extracción, limpieza y estructuración de los microdatos públicos de ENADE para análisis reproducibles.
+              </p>
+              <div class="project-tags" aria-label="Tecnologías utilizadas">
+                <span>Python</span>
+                <span>Pandas</span>
+                <span>Data Engineering</span>
+                <span>Open Data</span>
+              </div>
+            </div>
+            <div class="project-footer">
+              <a href="https://github.com/marcos-data-engineer/enade-data-pipeline" target="_blank" rel="noopener noreferrer" class="project-link">
                 <i class="fa fa-github" aria-hidden="true"></i> Ver Repositorio
               </a>
             </div>
