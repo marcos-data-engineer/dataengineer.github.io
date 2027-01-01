@@ -1,6 +1,6 @@
-# Portfolio — Marcos Vasconcellos de Andrade
+# Portfolio - Marcos Vasconcellos de Andrade
 
-Professional website and technical portfolio of **Marcos Vasconcellos de Andrade** — Data Engineer & Applied AI Architect | Private LLMs (`llama.cpp`), B2B Automation (`n8n`, Python, Docker), Oracle SQL & Enterprise Linux Infrastructure.
+Professional website and technical portfolio of **Marcos Vasconcellos de Andrade** - Data Engineer & Applied AI Architect | Private LLMs (`llama.cpp`), B2B Automation (`n8n`, Python, Docker), Oracle SQL & Enterprise Linux Infrastructure.
 
 **Live site:** [marcos-data-engineer.github.io/dataengineer.github.io](https://marcos-data-engineer.github.io/dataengineer.github.io/)
 
