@@ -1313,3 +1313,11 @@ section[tabindex="-1"]:focus,
 .section-container:focus {
   outline: none;
 }
+
+/* Certificacoes em largura total abaixo das 2 colunas */
+.cert-section { margin-top: 2.5rem; }
+.cert-section .cert-title { justify-content: center; text-align: center; margin-bottom: 1.25rem; }
+.cert-section .cert-list { max-width: 960px; margin: 0 auto; }
+.cert-section .cert-list li { display: flex; justify-content: space-between; align-items: center; gap: 1rem; }
+.cert-section .cert-issuer { white-space: nowrap; flex-shrink: 0; }
+.nav-link, nav a { white-space: nowrap; }
